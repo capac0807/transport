@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FQ&S TRANSPORT LTD</title>
+<style>
+  body, html { margin:0; padding:0; font-family: Arial, sans-serif; background:#f4f4f4; color:#333; scroll-behavior:smooth; }
+  a { text-decoration:none; color:inherit; }
+  img { max-width:100%; border-radius:10px; }
+
+  /* Sticky buttons top-right */
+  .sticky-buttons {
+    position:fixed;
+    top:20px;
+    right:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    z-index:999;
+  }
+  .sticky-buttons a {
+    padding:12px 20px;
+    border-radius:5px;
+    color:white;
+    font-weight:bold;
+    text-align:center;
+    display:block;
+    transition:0.3s;
+  }
+  .call-btn { background:#28a745; }
+  .call-btn:hover { background:#218838; }
+  .whatsapp-btn { background:#25D366; }
+  .whatsapp-btn:hover { background:#1ebe57; }
+
+  /* Slider fade */
+  .slider { position:relative; height:70vh; overflow:hidden; }
+  .slide { position:absolute; width:100%; height:100%; opacity:0; transition:opacity 1.5s ease-in-out; }
+  .slide.active { opacity:1; }
+  .slide img { width:100%; height:100%; object-fit:cover; }
+
+  .banner-text { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:white; text-align:center; z-index:2; }
+  .banner-text h1 { font-size:3rem; margin-bottom:10px; text-shadow:2px 2px 5px #000; animation:fadeIn 2s; }
+  .banner-text p { font-size:1.5rem; margin-bottom:20px; text-shadow:1px 1px 3px #000; animation:fadeIn 3s; }
+
+  @keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+
+  nav { display:flex; justify-content:center; background:#0077cc; flex-wrap:wrap; position:sticky; top:0; z-index:10; }
+  nav a { color:white; padding:15px 20px; display:block; transition:0.3s; }
+  nav a:hover { background:#005fa3; }
+
+  .container { max-width:1100px; margin:auto; padding:20px; }
+  section { margin-bottom:50px; }
+  h2 { color:#0077cc; text-align:center; margin-bottom:20px; }
+
+  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+  .service-card { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; transition:0.3s; }
+  .service-card:hover { transform:translateY(-5px); }
+
+  .pricing { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+  .price-card { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); flex:1 1 200px; text-align:center; transition:0.3s; }
+  .price-card:hover { transform:translateY(-5px); }
+  .price-card h3 { margin-top:0; }
+  .price-card p { font-size:1.2rem; }
+
+  form { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); max-width:600px; margin:auto; }
+  input, textarea, select { width:100%; padding:10px; margin-bottom:10px; font-size:1rem; border-radius:5px; border:1px solid #ccc; }
+  button { background:#0077cc; color:white; padding:10px; border:none; font-size:1rem; cursor:pointer; border-radius:5px; width:100%; }
+  button:hover { background:#005fa3; }
+
+  .testimonials { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+  .testimonial { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); font-style:italic; }
+
+  .contact-info { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; margin-bottom:20px; }
+  .contact-info p { margin:10px 0; font-size:1.1rem; }
+
+  footer { background:#0077cc; color:white; text-align:center; padding:20px; }
+  @media(max-width:768px){ .banner-text h1{font-size:2rem;} .banner-text p{font-size:1rem;} }
+</style>
+</head>
+<body>
+
+<!-- Sticky buttons -->
+<div class="sticky-buttons">
+  <a href="tel:07474172797" class="call-btn">Call Now</a>
+  <a href="https://wa.me/447474172797" target="_blank" class="whatsapp-btn">WhatsApp</a>
+</div>
+
+<!-- Slider -->
+<div class="slider">
+  <div class="slide active">
+    <img src="airport.jpg" alt="Airport transfer">
+  </div>
+  <div class="slide">
+    <img src="train.webp" alt="Train station transfer">
+  </div>
+  <div class="slide">
+    <img src="shipping.webp" alt="Cargo delivery">
+  </div>
+  <div class="banner-text">
+    <h1>FQ&S TRANSPORT LTD</h1>
+    <p>Reliable transport services in Wokingham, Winnersh, Reading, and surrounding areas</p>
+  </div>
+</div>
+
+<nav>
+  <a href="#passenger">Passenger Transport</a>
+  <a href="#cargo">Cargo & Moving</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- Servicii pasageri -->
+<section id="passenger">
+  <h2>Passenger & Luggage Transport</h2>
+  <p style="text-align:center; margin-bottom:20px;">We provide reliable transfers in Wokingham, Winnersh, Reading, and nearby areas, including airports: Heathrow, Luton, Gatwick, Stansted.</p>
+  <div class="services">
+    <div class="service-card">
+      <h3>Airport and luggage Transfers</h3>
+      <img src="duba.webp" alt="Airport transfer">
+      <p>Pick-up and drop-off at Heathrow, Luton, Gatwick, Stansted airports. Comfortable and reliable service.</p>
+    </div>
+    <div class="service-card">
+      <h3>Train Station Transfers</h3>
+      <img src="trainstransfer.jpeg" alt="Train station transfer">
+      <p>Safe and timely transfers to and from train stations in the local area.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Servicii marfă -->
+<section id="cargo">
+  <h2>Cargo & Furniture Transport</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>Construction Materials</h3>
+      <img src="materiale.jpeg" alt="Construction materials">
+      <p>Transport materials from stores to your project site or home in Wokingham, Winnersh, Reading, and surroundings.</p>
+    </div>
+    <div class="service-card">
+      <h3>Furniture & Large Items</h3>
+      <img src="ikea.jpeg" alt="Furniture delivery">
+      <p>Delivery of furniture and large goods to your home or office in the area.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Prețuri -->
+<section id="pricing">
+  <h2>Pricing (approx.)</h2>
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Airport Transfer</h3>
+      <p>From £30 per trip</p>
+    </div>
+    <div class="price-card">
+      <h3>Train Station Transfer</h3>
+      <p>From £20 per trip</p>
+    </div>
+    <div class="price-card">
+      <h3>Furniture Delivery</h3>
+      <p>From £40 per delivery</p>
+    </div>
+    <div class="price-card">
+      <h3>Construction Materials</h3>
+      <p>From £35 per delivery</p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimoniale -->
+<section id="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      "Fast and reliable! My airport transfer was smooth and stress-free." - Maria L.
+    </div>
+    <div class="testimonial">
+      "Delivered my IKEA furniture perfectly and on time. Highly recommend!" - John P.
+    </div>
+    <div class="testimonial">
+      "Very professional service for construction materials transport." - Alex D.
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact & Booking</h2>
+  <div class="contact-info">
+    <p><strong>Phone:</strong> <a href="tel:07474172797">07474172797</a></p>
+    <p><strong>Email:</strong> <a href="mailto:ukcapac.imports@yahoo.com">ukcapac.imports@yahoo.com</a></p>
+    <p><strong>WhatsApp:</strong> <a href="https://wa.me/447474172797" target="_blank">Chat on WhatsApp</a></p>
+    <p><strong>Location:</strong> Wokingham, Winnersh, Reading, UK</p>
+  </div>
+  <form action="mailto:ukcapac.imports@yahoo.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="service" placeholder="Service (e.g., Airport Transfer)" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 FQ&S TRANSPORT LTD | Wokingham, Winnersh, Reading | All rights reserved</p>
+</footer>
+
+<script>
+  // Slider fade JS
+  let slides = document.querySelectorAll('.slide');
+  let current = 0;
+  setInterval(() => {
+    slides[current].classList.remove('active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('active');
+  }, 5000);
+</script>
+
+</body>
+</html>
+
